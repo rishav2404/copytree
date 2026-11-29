@@ -14,3 +14,5 @@ npm run dev
 ```
 
 Build for production with `npm run build`.
+
+> NOTE: Check netlify for temp deployment state.
